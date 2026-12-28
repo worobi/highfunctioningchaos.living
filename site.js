@@ -1,25 +1,4 @@
-const contacts = {
-	brandon: {
-		name: "Brandon",
-		email: "brandon@highfunctioningchaos.living",
-		note: "App, website, planning tools, and general questions.",
-	},
-	monica: {
-		name: "Monica",
-		email: "monica@highfunctioningchaos.living",
-		note: "Blog, podcast, and community messages.",
-	},
-	nevaeh: {
-		name: "Brandon",
-		email: "brandon@highfunctioningchaos.living",
-		note: "Nice try. She's a minor. Her dad says no.",
-	},
-	shop: {
-		name: "Shop Help",
-		email: "leadbraincell@highfunctioningchaos.living",
-		note: "Orders, downloads, merch, bundles, and anything commerce-related.",
-	},
-};
+document.documentElement.classList.add("js");
 
 const navToggle = document.querySelector(".nav-toggle");
 const navLinks = document.querySelector(".nav-links");
@@ -63,23 +42,13 @@ document.addEventListener("keydown", (event) => {
 });
 mobileNavigation.addEventListener("change", () => setNavigationOpen(false));
 
-const contactButtons = document.querySelectorAll(".contact-btn");
-contactButtons.forEach((button) => {
-	button.setAttribute(
-		"aria-pressed",
-		String(button.classList.contains("active")),
-	);
-	button.addEventListener("click", () => {
-		const contact = contacts[button.dataset.contact];
-		if (!contact) return;
-		contactButtons.forEach((item) => {
-			item.classList.toggle("active", item === button);
-			item.setAttribute("aria-pressed", String(item === button));
-		});
-		document.getElementById("contact-name").textContent = contact.name;
-		document.getElementById("contact-note").textContent = contact.note;
-		const email = document.getElementById("contact-email");
-		email.textContent = contact.email;
-		email.href = `mailto:${contact.email}`;
-	});
+// Dismiss the expanded menu when clicking outside navigation.
+document.addEventListener("pointerdown", (event) => {
+	if (document.body.classList.contains("menu-open") && !event.target.closest(".site-nav")) {
+		setNavigationOpen(false);
+	}
+});
+
+document.querySelectorAll("[data-current-year]").forEach((element) => {
+	element.textContent = String(new Date().getFullYear());
 });
