@@ -3,11 +3,21 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>High Functioning Chaos | App</title>
+		<title>HFC Planner | High Functioning Chaos</title>
 		<meta
 			name="description"
 			content="Meet HFC Planner: a place for tasks, priorities, notes, and everyday planning."
 		/>
+		<link rel="canonical" href="https://highfunctioningchaos.living/hfc-os.html" />
+		<link rel="icon" href="brand/logo-icon.svg" type="image/svg+xml" />
+		<meta name="theme-color" content="#1A1A1A" />
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="High Functioning Chaos" />
+		<meta property="og:title" content="HFC Planner | High Functioning Chaos" />
+		<meta property="og:description" content="Meet HFC Planner: a place for tasks, priorities, notes, and everyday planning." />
+		<meta property="og:url" content="https://highfunctioningchaos.living/hfc-os.html" />
+		<meta property="og:image" content="https://highfunctioningchaos.living/brand/social/fb-cover.png" />
+		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
@@ -19,52 +29,22 @@
 	<body>
 		<a class="skip-link" href="#main">Skip to content</a>
 		<nav class="site-nav" aria-label="Primary navigation">
-			<a
-				class="brand-link"
-				href="index.html"
-				aria-label="High Functioning Chaos home"
-				><img src="brand/logo-icon.svg" alt="" /><span class="brand-name"
-					>High Functioning <span>Chaos</span></span
-				></a
-			><button
-				class="nav-toggle"
-				type="button"
-				aria-label="Open navigation"
-				aria-expanded="false"
-				aria-controls="primary-links"
-			>
-				<span></span>
-			</button>
+			<a class="brand-link" href="index.html" aria-label="High Functioning Chaos home">
+				<img src="brand/logo-icon.svg" alt="" width="32" height="32" />
+				<span class="brand-name">High Functioning <span>Chaos</span></span>
+			</a>
+			<button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-links"><span></span></button>
 			<ul class="nav-links" id="primary-links">
-				<li>
-					<a href="https://highfunctioningchaos.living/ecosystem.html"
-						>Podcast</a
-					>
-				</li>
+				<li><a href="ecosystem.html">Podcast</a></li>
 				<li><a href="https://www.highfunctioningchaos.blog/">Blog</a></li>
-				<li>
-					<a
-						class="active"
-						aria-current="page"
-						href="https://highfunctioningchaos.living/hfc-os.html"
-						>Planner</a
-					>
-				</li>
-				<li>
-					<a href="https://highfunctioningchaos.living/resources.html"
-						>Resources</a
-					>
-				</li>
-				<li><a href="https://highfunctioningchaos.store">Shop</a></li>
-				<li>
-					<a href="https://highfunctioningchaos.living/about.html">About</a>
-				</li>
-				<li>
-					<a href="https://highfunctioningchaos.living/contact.html">Contact</a>
-				</li>
+				<li><a href="hfc-os.html" class="active" aria-current="page">Planner</a></li>
+				<li><a href="resources.html">Resources</a></li>
+				<li><a href="shop.html">Shop</a></li>
+				<li><a href="about.html">About</a></li>
+				<li><a href="contact.html">Contact</a></li>
 			</ul>
 		</nav>
-		<main id="main">
+		<main id="main" tabindex="-1">
 			<header class="page-hero">
 				<div class="container">
 					<div class="eyebrow">HFC Planner</div>
@@ -77,7 +57,7 @@
 						<a
 							class="btn btn-primary"
 							href="https://planner.highfunctioningchaos.living"
-							>Open the app</a
+							>Open HFC Planner</a
 						>
 					</div>
 				</div>
@@ -118,9 +98,7 @@
 							Add one thing you keep forgetting. Start there.
 						</p>
 						<p>
-							The browser planner stores data in your browser. Keep backups of
-							anything important; don’t assume your entries will follow you to
-							another device.
+							The planner is a work in progress. Your data is saved in this browser only. Keep backups of anything important; entries do not automatically follow you to another device.
 						</p>
 						<div class="btn-row">
 							<a class="btn btn-outline" href="resources.html"
@@ -136,23 +114,18 @@
 				<div class="footer-grid">
 					<div>
 						<div class="footer-logo">High Functioning <span>Chaos</span></div>
-						<div class="copyright">&copy; 2026 High Functioning Chaos</div>
+						<div class="copyright">&copy; <span data-current-year>2026</span> High Functioning Chaos</div>
 					</div>
-					<div class="footer-links">
-						<a href="https://highfunctioningchaos.living/ecosystem.html"
-							>Podcast</a
-						><a href="https://www.highfunctioningchaos.blog/">Blog</a
-						><a href="https://highfunctioningchaos.living/hfc-os.html"
-							>Planner</a
-						><a href="https://highfunctioningchaos.living/resources.html"
-							>Resources</a
-						><a href="https://highfunctioningchaos.store">Shop</a
-						><a href="https://highfunctioningchaos.living/about.html">About</a
-						><a href="https://highfunctioningchaos.living/contact.html"
-							>Contact</a
-						>
-					<a href="https://discord.gg/9jzFpufk8f">Join the HFC Discord</a>
-					</div>
+					<nav class="footer-links" aria-label="Footer navigation">
+						<a href="ecosystem.html">Podcast</a>
+						<a href="https://www.highfunctioningchaos.blog/">Blog</a>
+						<a href="hfc-os.html" aria-current="page">Planner</a>
+						<a href="resources.html">Resources</a>
+						<a href="shop.html">Shop</a>
+						<a href="about.html">About</a>
+						<a href="contact.html">Contact</a>
+						<a href="https://discord.gg/9jzFpufk8f">Join the HFC Discord</a>
+					</nav>
 				</div>
 				<div class="site-disclaimer">
 					<h2>From experience.</h2>
@@ -164,6 +137,6 @@
 				</div>
 			</div>
 		</footer>
-		<script src="site.js"></script>
+		<script src="site.js" defer></script>
 	</body>
 </html>

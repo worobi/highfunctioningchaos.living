@@ -1366,3 +1366,79 @@ h2 {
 .accent {
 	color: var(--crimson);
 }
+
+/* Review: preserve the existing HFC palette while keeping navigation usable and content compact. */
+.nav-links a[aria-current="page"],
+.footer-links a[aria-current="page"] {
+	color: var(--accent-text);
+	text-decoration: underline;
+	text-underline-offset: 0.25em;
+}
+.skip-link {
+	position: fixed;
+}
+.skip-link:focus {
+	top: 0.5rem;
+}
+.contact-cards {
+	margin-top: 1.5rem;
+}
+.email-link {
+	display: inline-block;
+	margin-top: 1rem;
+	overflow-wrap: anywhere;
+	color: var(--beige);
+	text-underline-offset: 0.2em;
+}
+.email-link:hover {
+	color: var(--accent-text);
+}
+.contact-boundary {
+	margin-top: 1.5rem;
+	max-width: 72ch;
+}
+.team-bios .content-card h2 {
+	margin-bottom: 1.25rem;
+}
+@media (min-width: 981px) {
+	.home-hero {
+		min-height: min(76svh, 46rem);
+	}
+}
+@media (max-width: 1100px) {
+	/* Navigation remains available if the script cannot load. */
+	html:not(.js) .site-nav {
+		position: static;
+		flex-wrap: wrap;
+	}
+	html:not(.js) .nav-toggle {
+		display: none;
+	}
+	html:not(.js) .nav-links {
+		position: static;
+		display: grid;
+		flex-basis: 100%;
+		max-height: none;
+		background: transparent;
+		padding: 0;
+	}
+	html:not(.js) .page-hero {
+		padding-top: 3rem;
+	}
+}
+@media (max-width: 360px) {
+	.site-nav {
+		gap: 0.6rem;
+	}
+	.brand-link img {
+		width: 28px;
+		height: 28px;
+	}
+	.brand-name {
+		font-size: 1.1rem;
+	}
+	.home-hero h1,
+	.page-hero h1 {
+		font-size: clamp(2.7rem, 13vw, 3.3rem);
+	}
+}
